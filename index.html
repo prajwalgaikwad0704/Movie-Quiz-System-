@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie Intelligence Challenge 🎬</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- NAME SCREEN -->
+  <div id="nameScreen" class="card">
+    <h1>🎬 Movie Intelligence Challenge</h1>
+    <input type="text" id="playerName" placeholder="Enter Your Name">
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="gameScreen" class="hidden card">
+
+    <h2 id="roundTitle"></h2>
+    <h3 id="question"></h3>
+
+    <div id="options"></div>
+
+    <p id="feedback"></p>
+    <p id="score">Score: 0</p>
+
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <!-- RESULT SCREEN -->
+  <div id="resultScreen" class="hidden card">
+
+    <h1>🏁 Final Result</h1>
+    <h2 id="finalName"></h2>
+    <p id="finalScore"></p>
+    <h2 id="badge"></h2>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
